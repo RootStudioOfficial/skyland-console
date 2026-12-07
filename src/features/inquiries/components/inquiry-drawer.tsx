@@ -321,6 +321,11 @@ export function InquiryDrawer({
                         >
                           <div>
                             <span className="font-medium">{product.title}</span>
+                            {item.childAges && item.childAges.length > 0 ? (
+                              <p className="mt-1 text-xs text-muted-foreground">
+                                Children’s ages (years) · {item.childAges.join(", ")}
+                              </p>
+                            ) : null}
                             {item.privateTourOption ? (
                               <div className="mt-1 text-xs text-muted-foreground">
                                 <p className="font-medium">

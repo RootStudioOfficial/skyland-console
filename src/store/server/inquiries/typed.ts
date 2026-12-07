@@ -21,6 +21,7 @@ export type WorkflowItem = {
   requestedDate?: string
   adultCount?: number
   childCount?: number
+  childAges?: number[]
   infantCount?: number
   quantity?: number
   privateTourOption?: {
